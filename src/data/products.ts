@@ -26,7 +26,7 @@ export const PRODUCTS: Product[] = [
     segment: "wanita",
     isNew: true,
     colors: ["#8B4A3C", "#C9A96E", "#1A1614"],
-    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/produk-uno-001.jpg",
     description: "Dress wrap dengan motif kombinasi klasik-modern, bahan katun premium, nyaman untuk acara semi-formal.",
     sizes: ["S", "M", "L", "XL", "Custom Size"],
     batikMotif: "Prada Kombinasi",
@@ -34,7 +34,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 28,
     images: [
-      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=800"
+      "/images/products/produk-uno-001.jpg"
     ],
     stock: 14
   },
@@ -47,7 +47,7 @@ export const PRODUCTS: Product[] = [
     segment: "wanita",
     isNew: true,
     colors: ["#1A1614", "#C9A96E"],
-    image: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/produk-uno-002.jpg",
     description: "Dress midi bertingkat dengan motif parang, potongan A-line, cocok untuk acara keluarga & kerja.",
     sizes: ["S", "M", "L", "XL"],
     batikMotif: "Parang Kusumo",
@@ -55,7 +55,7 @@ export const PRODUCTS: Product[] = [
     rating: 5.0,
     reviewCount: 34,
     images: [
-      "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&q=80&w=800"
+      "/images/products/produk-uno-002.jpg"
     ],
     stock: 10
   },
@@ -68,7 +68,7 @@ export const PRODUCTS: Product[] = [
     segment: "pria",
     isNew: true,
     colors: ["#1A1614", "#8B4A3C"],
-    image: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/produk-uno-003.png",
     description: "Kemeja batik pria lengan panjang, motif geometris halus, bahan katun adem, cocok untuk acara formal.",
     sizes: ["M", "L", "XL", "XXL"],
     batikMotif: "Parang Barong",
@@ -76,7 +76,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 42,
     images: [
-      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=800"
+      "/images/products/produk-uno-003.png"
     ],
     stock: 18
   },
@@ -89,7 +89,7 @@ export const PRODUCTS: Product[] = [
     segment: "pria",
     isNew: false,
     colors: ["#3A4A5C", "#C9A96E"],
-    image: "https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/produk-uno-004.png",
     description: "Kemeja slim fit dengan motif mega mendung khas Cirebon, cocok gaya kerja maupun santai.",
     sizes: ["S", "M", "L", "XL"],
     batikMotif: "Mega Mendung Royal",
@@ -97,7 +97,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 19,
     images: [
-      "https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?auto=format&fit=crop&q=80&w=800"
+      "/images/products/produk-uno-004.png"
     ],
     stock: 15
   },
@@ -110,7 +110,7 @@ export const PRODUCTS: Product[] = [
     segment: "couple",
     isNew: true,
     colors: ["#E8B9B0", "#1A1614"],
-    image: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/produk-uno-005.png",
     description: "Set couple dress wanita & kemeja pria dengan motif senada, cocok untuk sesi foto & acara pasangan.",
     sizes: ["M", "L", "XL", "Custom Size"],
     batikMotif: "Sekar Jagad Harmony",
@@ -118,7 +118,7 @@ export const PRODUCTS: Product[] = [
     rating: 5.0,
     reviewCount: 56,
     images: [
-      "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&q=80&w=800"
+      "/images/products/produk-uno-005.png"
     ],
     stock: 8
   },
@@ -131,7 +131,7 @@ export const PRODUCTS: Product[] = [
     segment: "couple",
     isNew: false,
     colors: ["#8B4A3C", "#FBF6F1"],
-    image: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/produk-uno-006.png",
     description: "Set couple kasual harian, bahan ringan, motif kawung dengan warna earthtone.",
     sizes: ["S", "M", "L", "XL"],
     batikMotif: "Kawung Earthtone",
@@ -139,7 +139,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.7,
     reviewCount: 22,
     images: [
-      "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=80&w=800"
+      "/images/products/produk-uno-006.png"
     ],
     stock: 12
   },
@@ -152,7 +152,7 @@ export const PRODUCTS: Product[] = [
     segment: "wanita",
     isNew: true,
     colors: ["#C9A96E", "#1A1614"],
-    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/produk-uno-007.png",
     description: "Outer kimono ringan, cocok dipakai di atas dress polos atau kaos untuk tampilan kasual-elegan.",
     sizes: ["All Size Fit to XL"],
     batikMotif: "Truntum Bintang",
@@ -160,7 +160,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 31,
     images: [
-      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=800"
+      "/images/products/produk-uno-007.png"
     ],
     stock: 20
   },
@@ -173,7 +173,7 @@ export const PRODUCTS: Product[] = [
     segment: "wanita",
     isNew: false,
     colors: ["#1A1614", "#8B4A3C"],
-    image: "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/produk-uno-008.png",
     description: "Blazer batik untuk kebutuhan kerja formal, potongan tailored, motif kontemporer minimalis.",
     sizes: ["S", "M", "L", "XL"],
     batikMotif: "Modern Kontemporer",
@@ -181,7 +181,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 15,
     images: [
-      "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&q=80&w=800"
+      "/images/products/produk-uno-008.png"
     ],
     stock: 9
   },
@@ -194,7 +194,7 @@ export const PRODUCTS: Product[] = [
     segment: "wanita",
     isNew: false,
     colors: ["#3A4A5C", "#C9A96E"],
-    image: "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/produk-uno-009.jpg",
     description: "Setelan dua potong untuk kebutuhan kantor, motif batik halus dengan potongan modern.",
     sizes: ["S", "M", "L", "XL"],
     batikMotif: "Tunik Parang Modern",
@@ -202,7 +202,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 27,
     images: [
-      "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=800"
+      "/images/products/produk-uno-009.jpg"
     ],
     stock: 11
   },
@@ -215,7 +215,7 @@ export const PRODUCTS: Product[] = [
     segment: "wanita",
     isNew: true,
     colors: ["#8B4A3C", "#C9A96E", "#1A1614"],
-    image: "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/produk-uno-010.png",
     description: "Gaun batik untuk acara pesta/resepsi, motif sidomukti dengan detail payet halus di bagian dada.",
     sizes: ["S", "M", "L", "Custom Size"],
     batikMotif: "Sidomukti Luxury",
@@ -223,7 +223,7 @@ export const PRODUCTS: Product[] = [
     rating: 5.0,
     reviewCount: 40,
     images: [
-      "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&q=80&w=800"
+      "/images/products/produk-uno-010.png"
     ],
     stock: 7
   },
@@ -236,7 +236,7 @@ export const PRODUCTS: Product[] = [
     segment: "keluarga",
     isNew: true,
     colors: ["#1A1614", "#E8B9B0", "#C9A96E"],
-    image: "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/produk-uno-011.png",
     description: "Set keluarga (ayah, ibu, anak) motif senada, cocok untuk acara keluarga besar & sesi foto tahunan.",
     sizes: ["Custom Family Sizes"],
     batikMotif: "Griya Parang Family",
@@ -244,7 +244,7 @@ export const PRODUCTS: Product[] = [
     rating: 5.0,
     reviewCount: 18,
     images: [
-      "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&q=80&w=800"
+      "/images/products/produk-uno-011.png"
     ],
     stock: 8
   },
@@ -257,7 +257,7 @@ export const PRODUCTS: Product[] = [
     segment: "keluarga",
     isNew: false,
     colors: ["#3A4A5C", "#8B4A3C", "#C9A96E"],
-    image: "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&q=80&w=800",
+    image: "/images/products/produk-uno-012.png",
     description: "Set keluarga lengkap 4 anggota, motif senada dengan variasi model sesuai usia.",
     sizes: ["Custom Family Sizes"],
     batikMotif: "Kawung Royal Set",
@@ -265,7 +265,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 24,
     images: [
-      "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&q=80&w=800"
+      "/images/products/produk-uno-012.png"
     ],
     stock: 6
   }
@@ -335,42 +335,42 @@ export const TESTIMONIALS = [
 export const LOOKBOOK_IMAGES = [
   {
     id: "lb-01",
-    url: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=600",
+    url: "/images/lookbook/lookbook-01.png",
     likes: "1.2k",
     handle: "@ratnadewi_ootd",
     caption: "Anggun dalam balutan Dress Batik Wrap Prada UNO BATIK ✨"
   },
   {
     id: "lb-02",
-    url: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=600",
+    url: "/images/lookbook/lookbook-02.png",
     likes: "890",
     handle: "@hendraw_style",
     caption: "Kemeja batik pria slimfit untuk meeting formal kantor"
   },
   {
     id: "lb-03",
-    url: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&q=80&w=600",
+    url: "/images/lookbook/lookbook-03.png",
     likes: "2.4k",
     handle: "@mayastory",
     caption: "Sarimbit Batik Couple pas banget buat kondangan weekend ini"
   },
   {
     id: "lb-04",
-    url: "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&q=80&w=600",
+    url: "/images/lookbook/lookbook-04.jpg",
     likes: "1.5k",
     handle: "@fashion_batik_id",
     caption: "OOTD Batik modern kekinian dari UNO BATIK Boutique"
   },
   {
     id: "lb-05",
-    url: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&q=80&w=600",
+    url: "/images/lookbook/lookbook-05.png",
     likes: "3.1k",
     handle: "@dian.style",
     caption: "Blouse batik eksklusif nyaman dipake seharian dikantor"
   },
   {
     id: "lb-06",
-    url: "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=600",
+    url: "/images/lookbook/lookbook-06.png",
     likes: "1.8k",
     handle: "@ananda_batik",
     caption: "Inspirasi kebaya & kain batik nusantara UNO BATIK"

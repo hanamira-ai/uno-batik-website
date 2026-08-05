@@ -13,7 +13,7 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({ onSelectCategory }) 
       title: 'Untuk Wanita',
       subtitle: 'Dress, Blouse, Set & Outer Batik Modern',
       count: '18+ Motif Best Seller',
-      image: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&q=80&w=800',
+      image: '/images/categories/kategori-wanita.png',
       badge: 'Boutique Collection'
     },
     {
@@ -21,7 +21,7 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({ onSelectCategory }) 
       title: 'Untuk Pria',
       subtitle: 'Kemeja Batik Slimfit & Furing Halus',
       count: '12+ Pilihan Kemeja',
-      image: 'https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?auto=format&fit=crop&q=80&w=800',
+      image: '/images/categories/kategori-pria.png',
       badge: 'Formal & Casual'
     },
     {
@@ -29,7 +29,7 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({ onSelectCategory }) 
       title: 'Couple Set',
       subtitle: 'Sarimbit Pasangan Harmonis & Elegant',
       count: '8+ Paket Sarimbit',
-      image: 'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&q=80&w=800',
+      image: '/images/categories/kategori-couple.jpg',
       badge: 'Kondangan & Lamaran'
     },
     {
@@ -37,7 +37,7 @@ export const CategoryGrid: React.FC<CategoryGridProps> = ({ onSelectCategory }) 
       title: 'Family Set',
       subtitle: 'Set Batik Seragam Keluarga & Acara',
       count: 'Custom Size Request',
-      image: 'https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&q=80&w=800',
+      image: '/images/categories/kategori-family.png',
       badge: 'Seragam Acara'
     },
   ];

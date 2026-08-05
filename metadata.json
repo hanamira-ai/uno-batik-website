@@ -1,0 +1,6 @@
+{
+  "name": "UNO BATIK",
+  "description": "Boutique Batik Modern Indonesia - Batik Otentik, Gaya Tanpa Batas. Fashion batik elegan untuk Wanita, Pria, Couple, dan Keluarga.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
